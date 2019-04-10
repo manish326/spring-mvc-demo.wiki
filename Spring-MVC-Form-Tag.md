@@ -10,12 +10,13 @@
 
 ## Form Tag:
 	
-form:form
-form:input
-form:textarea
-form:checkbox
-form:radiobutton
-form:select
+* form:form
+* form:input
+* form:textarea
+* form:checkbox
+* form:radiobutton
+* form:select
+* ...
 
 ## How to reference Spring MVC Form Tags:
 
